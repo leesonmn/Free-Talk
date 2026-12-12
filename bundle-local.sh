@@ -6,7 +6,7 @@ export PATH="/usr/bin:/bin:/usr/sbin:/sbin"
 ROOT="${0:A:h}"
 APP_NAME='Free Talk'
 BUNDLE_ID="${FREE_TALK_BUNDLE_ID:-org.freetalk.remote.macos}"
-VERSION='2.0.21-free.1'
+VERSION='2.0.21-free.2'
 [[ "$BUNDLE_ID" =~ '^[a-zA-Z0-9-]+([.][a-zA-Z0-9-]+)+$' ]] || { print -u2 "Invalid FREE_TALK_BUNDLE_ID"; exit 2; }
 (( $# <= 1 )) || { print -u2 "Usage: $0 [destination-dir | output.app]"; exit 2; }
 DEST="${1:-$ROOT/.build/$APP_NAME.app}"
@@ -103,7 +103,7 @@ for key in CFBundleURLTypes CFBundleDocumentTypes UTExportedTypeDeclarations \
 done
 plutil -replace CFBundleIdentifier -string "$BUNDLE_ID" "$PLIST"
 plutil -replace CFBundleShortVersionString -string "$VERSION" "$PLIST"
-plutil -replace CFBundleVersion -string "550.4" "$PLIST"
+plutil -replace CFBundleVersion -string "550.5" "$PLIST"
 plutil -replace LSMinimumSystemVersion -string '26.0' "$PLIST"
 plutil -replace CFBundleIconFile -string FreeTalk "$PLIST"
 plutil -replace SUEnableAutomaticChecks -bool false "$PLIST"

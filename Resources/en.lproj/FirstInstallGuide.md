@@ -1,6 +1,6 @@
 # Get started with Free Talk
 
-Free Talk 2.0.21-free.1 is a permanently free, independent GPL-3.0-only fork of [SayAll](https://github.com/HD838A/remote-mic-app). It requires a Mac with Apple silicon and macOS 26 or later.
+Free Talk 2.0.21-free.2 is a permanently free, independent GPL-3.0-only fork of [SayAll](https://github.com/HD838A/remote-mic-app). It requires a Mac with Apple silicon and macOS 26 or later.
 
 1. Download the [latest release](https://github.com/leesonmn/Free-Talk/releases/latest), unpack it and move Free Talk to Applications. The app is ad hoc signed and has not been notarized by Apple. Open it only if you trust the source.
 2. Quit SayAll if it is using the remote. Pair your Xiaomi RC001 or RC003 in Bluetooth settings, then confirm the connection in Free Talk.

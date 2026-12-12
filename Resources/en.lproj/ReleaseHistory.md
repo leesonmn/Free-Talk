@@ -1,4 +1,6 @@
-# Free Talk 2.0.21-free.1 (550.4)
+# Free Talk 2.0.21-free.2 (550.5)
+
+Single clicks, double clicks and long presses show the assigned app icon and name. Icons update when you change a binding.
 
 Free Talk is a permanently free, independent GPL-3.0-only fork of [SayAll 2.0.21](https://github.com/HD838A/remote-mic-app/tree/v2.0.21).
 

@@ -1,6 +1,6 @@
 # 开始使用 Free Talk
 
-Free Talk 2.0.21-free.1 是 [SayAll](https://github.com/HD838A/remote-mic-app) 的独立开源分支，沿用 GPL-3.0-only，永久免费。需要 Apple 芯片 Mac 和 macOS 26 或更高版本。
+Free Talk 2.0.21-free.2 是 [SayAll](https://github.com/HD838A/remote-mic-app) 的独立开源分支，沿用 GPL-3.0-only，永久免费。需要 Apple 芯片 Mac 和 macOS 26 或更高版本。
 
 1. 从 [GitHub 发布页](https://github.com/leesonmn/Free-Talk/releases/latest) 下载，展开后把 Free Talk 放入“应用程序”。应用采用本地临时签名，未经 Apple 公证。仅在确认来源可信后打开。
 2. 退出正在使用遥控器的 SayAll。在系统蓝牙中配对小米 RC001 或 RC003，再到 Free Talk 中确认已连接。

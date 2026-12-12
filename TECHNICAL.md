@@ -1,4 +1,4 @@
-# Free Talk 2.0.21-free.1 · 技术说明
+# Free Talk 2.0.21-free.2 · 技术说明
 
 Free Talk 是基于 [SayAll 2.0.21](https://github.com/HD838A/remote-mic-app/tree/v2.0.21) 的独立开源分支，代码沿用 GPL-3.0-only，永久免费。适用于 Apple 芯片 Mac 和 macOS 26 及以上版本。发布包采用本地临时签名，未经 Apple 公证。
 

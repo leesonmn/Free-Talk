@@ -1,4 +1,4 @@
-Help me set up Free Talk 2.0.21-free.1 on an Apple silicon Mac running macOS 26 or later. Confirm the Xiaomi RC001 or RC003 is connected in Free Talk and no other app is using it. Check Bluetooth, Input Monitoring and Accessibility. Let me grant permissions myself.
+Help me set up Free Talk 2.0.21-free.2 on an Apple silicon Mac running macOS 26 or later. Confirm the Xiaomi RC001 or RC003 is connected in Free Talk and no other app is using it. Check Bluetooth, Input Monitoring and Accessibility. Let me grant permissions myself.
 
 Use the default on-device Mandarin option. Ask me to click the test field, hold the remote voice button, speak a Mandarin sentence and release. Confirm that text appears, then repeat in TextEdit. If it fails, identify the first failed step among button input, audio, speech recognition and text insertion.
 
