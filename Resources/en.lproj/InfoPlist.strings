@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Free Talk";
+"CFBundleName" = "Free Talk";
+"NSBluetoothAlwaysUsageDescription" = "Free Talk uses Bluetooth to receive button presses and microphone audio from your remote.";
+"NSLocalNetworkUsageDescription" = "Free Talk connects to compatible devices on your local network to receive button presses and microphone audio.";
+"NSMicrophoneUsageDescription" = "Free Talk uses the selected microphone when you enable dictation with your Mac’s microphone.";

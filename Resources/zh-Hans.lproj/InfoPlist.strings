@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Free Talk";
+"CFBundleName" = "Free Talk";
+"NSBluetoothAlwaysUsageDescription" = "Free Talk 通过蓝牙接收遥控器按键和麦克风声音。";
+"NSLocalNetworkUsageDescription" = "Free Talk 使用本地网络连接附近的兼容设备，接收按键和麦克风声音。";
+"NSMicrophoneUsageDescription" = "仅在你启用 Mac 麦克风输入时，Free Talk 才会使用所选麦克风。";

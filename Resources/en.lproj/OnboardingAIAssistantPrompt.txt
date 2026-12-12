@@ -1,0 +1,7 @@
+Help me set up Free Talk 2.0.21-free.1 on an Apple silicon Mac running macOS 26 or later. Confirm the Xiaomi RC001 or RC003 is connected in Free Talk and no other app is using it. Check Bluetooth, Input Monitoring and Accessibility. Let me grant permissions myself.
+
+Use the default on-device Mandarin option. Ask me to click the test field, hold the remote voice button, speak a Mandarin sentence and release. Confirm that text appears, then repeat in TextEdit. If it fails, identify the first failed step among button input, audio, speech recognition and text insertion.
+
+Only if I choose Doubao Input Method, switch to external input. Match the hold key to right Command, enable global voice activation in Doubao and choose MiRemoteV 2ch for Free Talk output and Doubao microphone input. The driver is separate. See https://github.com/HD838A/remote-mic-app
+
+Keep system protections enabled. Do not read my dictation history or publish device identifiers. Report success only after I confirm real text appeared. Support is available at https://github.com/leesonmn/Free-Talk/issues
